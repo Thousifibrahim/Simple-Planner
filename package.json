@@ -1,9 +1,9 @@
 {
-  "name": "ai-todo-assistant",
+  "name": "simple-planner",
   "private": true,
   "version": "2.0.0",
   "type": "module",
-  "description": "Production-ready AI-powered voice-controlled todo application",
+  "description": "A focused voice-assisted task planning application",
   "keywords": ["ai", "voice-assistant", "todo", "task-management", "react", "production-ready"],
   "author": "SmdSpace-dev",
   "license": "MIT",
