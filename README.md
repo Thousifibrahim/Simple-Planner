@@ -16,9 +16,9 @@ A browser-based AI-assisted and voice-controlled task planner with a clean, resp
 - Output directory: `dist`
 - No server-side credentials are required in the browser bundle.
 
-Current deployment: [https://askto-do.pages.dev/](https://askto-do.pages.dev/)
+Current deployment: [https://simpleplanner-ez6.pages.dev/](https://simpleplanner-ez6.pages.dev/)
 
-The Cloudflare project and custom hostname will be aligned with the repository name during the account migration.
+The Cloudflare Pages project is owned by the ahilxdesigns account and deployed under the verified `simpleplanner-ez6.pages.dev` hostname.
 
 ## Local development
 
